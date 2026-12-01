@@ -204,6 +204,7 @@ http://cdn.kcz66.com
 http://cdn.weloverkn.ru
 http://cdn19.sharfvpn.top
 http://cdnfire.xiaomispeed.com
+http://cdnpl.worldfly.io
 http://cfcloud.cyou
 http://cfhycoprmrr.shop
 http://cfvvv-ev1.pages.dev
@@ -1959,6 +1960,7 @@ https://aa.mibei77.com
 https://aa.needss.link
 https://aa.xn--pzypc.store
 https://aa1.tcip.top
+https://aaa.1127-00.ccwu.cc
 https://aaa.changyouVPN.top
 https://aaa.flylink.cyou
 https://aaa.ssy74.xyz
@@ -1966,6 +1968,9 @@ https://aaa.us123.icu
 https://aaa.yunduanjc.top
 https://aaaa.bbbb.com:11111
 https://aaaa.gay
+https://aaaaa.1127-00.ccwu.cc
+https://aaaaaa.1127-00.ccwu.cc
+https://aaaaaaa.1127-00.ccwu.cc
 https://aac.wzai.top
 https://aaxc.club
 https://ab.551221.xyz
@@ -2381,6 +2386,7 @@ https://api.openai.com
 https://api.openproxy.space
 https://api.otcopusvpn.cc:18008
 https://api.oxygenproxy.top
+https://api.packet.ai
 https://api.pandanetwork.dpdns.org
 https://api.pay.pm
 https://api.pithecia.com
@@ -2574,6 +2580,7 @@ https://app.zoogvpn.com
 https://app05.oneclickhost.eu
 https://appbhteffsi3308.h5.xiaoeknow.com
 https://appdir.buzz
+https://appgallery.huawei.com
 https://applink.feishu.cn
 https://apps.airfree.cloud
 https://apps.irancdn.org
@@ -3436,6 +3443,7 @@ https://clash-meta.wiki
 https://clash.20101103.xyz
 https://clash.221207.xyz
 https://clash.crossxx.com
+https://clash.jctaoo.com
 https://clash.jctaoo.site
 https://clash.llleman.com
 https://clash.md
@@ -3673,6 +3681,7 @@ https://coronavirus.jhu.edu
 https://corporate.visa.com
 https://cors.buildtest.site
 https://coscup.org
+https://count.awavenue.top
 https://count.getloli.com
 https://counterpointresearch.com
 https://course.aiadvisoryboard.me
@@ -3813,6 +3822,7 @@ https://dash.hctxse.cc
 https://dash.hot123.me
 https://dash.knjc.cfd
 https://dash.netflixs.net
+https://dash.packet.ai
 https://dash.pqjc.site
 https://dash.sinqin.net
 https://dash.sjakd.store
@@ -5501,6 +5511,7 @@ https://huahe.link
 https://huaikhwang.central-world.org
 https://huan.ma-etcs.fun
 https://huancloud.cn
+https://huangguoai.com
 https://huangjj27.gitlab.io
 https://huanjue.xyz
 https://huanyuyunvip.com
@@ -5787,6 +5798,10 @@ https://itlao6.com
 https://itnext.io
 https://itns.s3.us-east-2.amazonaws.com
 https://itubego.com
+https://itxh888.huanqiutiaff.com
+https://itxh888.kuajieaff.com
+https://itxh888.worryfreeaff.com
+https://itxh888.yunjiexianaff.com
 https://iuenc35ziec.684821.xyz
 https://ivira.ai
 https://ivuxy.tech
@@ -5969,6 +5984,7 @@ https://kalami-eew.pages.dev
 https://kalbodteam.ir
 https://kami.tw93.fun
 https://kan.gar.ooo
+https://kan.waiguotai.top
 https://kanao.xyz
 https://kaneo.app
 https://kaochang.click
@@ -6740,6 +6756,7 @@ https://mqk4azjxg8skg6gfelpb.stcserver-cloud.com
 https://mractive.pouyan.it
 https://mremoteng.readthedocs.io
 https://mro5n.no-mad-world.club
+https://mroffice.ai
 https://mrpm.cc
 https://mrpooya.top
 https://mrxn.net
@@ -7137,6 +7154,7 @@ https://oddetall.no
 https://odvr.nic.cz
 https://odysee.com
 https://odysseycdn.cyou
+https://ofac.treasury.gov
 https://offer.tidal.com
 https://official.b-cdn.net
 https://ogy.de
@@ -7284,6 +7302,7 @@ https://oxdtangx.top
 https://oywDiF.absslk.xyz
 https://p0.mahilobia.org
 https://p105039.lvcha.me
+https://p1tiaozhuan.top
 https://p30download.ir
 https://p3x9v.no-mad-sub.one
 https://p7e-1u0gwjxi9zh-0.pages.dev
@@ -7336,6 +7355,7 @@ https://panel.xingvoy.com
 https://panel.xuebifast.com
 https://panel.ykkk.best
 https://panel3.touhou.tel
+https://panelsaz.mamadhp.ir:443
 https://panstar.ai
 https://paolu.pics
 https://paper.dropbox.com
@@ -8509,6 +8529,7 @@ https://start.1password.com
 https://start.boldvoice.com
 https://startmy.cc
 https://startupsventurecapital.com
+https://stash.wiki
 https://stash.ws
 https://stat.ripe.net
 https://static-file-global.353355.xyz
@@ -8654,6 +8675,7 @@ https://sub.cnkizzc.eu.org
 https://sub.colacloud.net
 https://sub.coo.ga
 https://sub.crazyact.com
+https://sub.creamycake.org
 https://sub.cucloud.top
 https://sub.curtinp.cc.cd
 https://sub.czrk168.top
@@ -10004,6 +10026,7 @@ https://wd.vpnyun.link
 https://wde.333756.xyz
 https://wde.ae1autumn.cc.cd
 https://wdf.suf.ccwu.cc
+https://wdice-ref.online
 https://wds.ecsxs.com
 https://wdsl88cc-sl.shenlong.wiki
 https://weavr.ai
@@ -11072,6 +11095,7 @@ https://www.mowglii.com
 https://www.mozilla.org
 https://www.mplus.org.hk
 https://www.mpyit.com
+https://www.mrouter
 https://www.msftconnecttest.com
 https://www.msit.go.kr
 https://www.msra.cn
@@ -11627,6 +11651,7 @@ https://www.watermarkremover.io
 https://www.wdssmq.com
 https://www.weave.works
 https://www.weibo.com
+https://www.wes.org
 https://www.westerndigital.com
 https://www.westernunion.com
 https://www.wexgc.com
@@ -11817,6 +11842,7 @@ https://wwww.luoyun7.com
 https://wwwww.12.kg
 https://wwwww.luoyun7.com
 https://wwwwww.luoyun7.com
+https://wwwwwwww.1127-05.ccwu.cc
 https://wwwx.qyshare.com
 https://wwx.lanzout.com
 https://wwxox.lanzouu.com
@@ -11851,6 +11877,7 @@ https://x.fengwo.online
 https://x.juzi.lat
 https://x.keya.pw
 https://x.nsa.cc
+https://x.r555.qzz.io
 https://x.v50.lat
 https://x.xfuti.buzz
 https://x0z68.xiaoqingwa.xyz
@@ -12132,6 +12159,7 @@ https://xyz.gosurfing.net
 https://xz.54264944.xyz
 https://xzjb8.no-mad-world.club
 https://y.1106-8.kdns.fr
+https://y.355555555.xyz
 https://y.j-0.de5.net
 https://y.kukeyun.cc
 https://y.yfkpay.com
