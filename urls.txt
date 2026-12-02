@@ -4191,6 +4191,7 @@ https://docs.cozy.io
 https://docs.crawlab.cn
 https://docs.cubic.dev
 https://docs.datastax.com
+https://docs.devin.ai
 https://docs.dify.ai
 https://docs.digitalocean.com
 https://docs.docmd.io
@@ -5393,6 +5394,7 @@ https://her.blue
 https://hermanradtke.com
 https://hermes-agent.nousresearch.com
 https://hermes.xiaoyao-88.com
+https://hermit.ytoo.online
 https://heroku.com
 https://hexo.io
 https://hexworth-prime.web.app
@@ -5903,6 +5905,7 @@ https://jj.mikasajzy.dynv6.net
 https://jjjjjjjji.191292.xyz
 https://jjzcloud.top
 https://jkcloud.icu
+https://jkun.1qqdg.cn
 https://jkun.waimaosass.icu
 https://jlhcloud.us.kg
 https://jmawireless.com
@@ -6125,6 +6128,7 @@ https://kubadownload.com
 https://kubernetes.io
 https://kubernetes.slack.com
 https://kukeyun.cc
+https://kuli4.kuli-online.guru
 https://kunkun.zmxoo.xyz
 https://kunlun.kunlun01.com
 https://kurdstore.info
@@ -6217,6 +6221,7 @@ https://leviko-teraidery.ir:443
 https://leviko.godmojtaba.workers.dev
 https://lewiscampbell.tech
 https://leworkcihsa.shop
+https://lfkociusahd.shop
 https://lh2gry1fffkx.top
 https://li2.drsaina.com
 https://liangxin.xyz
@@ -6990,6 +6995,7 @@ https://news.layervault.com
 https://news.mindynode.com
 https://news.mtn.co.kr
 https://news.now.com
+https://news.pedaily.cn
 https://news.qq.com
 https://news.remarkable.com
 https://news.ricoh-imaging.co.jp
@@ -9296,6 +9302,7 @@ https://taplink.cc
 https://tappr.io
 https://tapsi.link
 https://tarahno.com
+https://tars.chat
 https://tas360.au
 https://taskfile.dev
 https://tategaki.de
@@ -10820,6 +10827,7 @@ https://www.hzcat.net
 https://www.i-dont-care-about-cookies.eu
 https://www.i18ncode.com
 https://www.ia.ac.cn
+https://www.iai.co.il
 https://www.ibm.com
 https://www.icloud.com
 https://www.idc.com
@@ -11038,6 +11046,7 @@ https://www.maopx.com
 https://www.mate.vip
 https://www.maxkey.top
 https://www.maxmind.com
+https://www.mda.mil
 https://www.mediafire.com
 https://www.mediatek.com
 https://www.mefcl.com
@@ -11079,6 +11088,7 @@ https://www.mkcloud.net
 https://www.mm9.ltd
 https://www.mnucv.xyz
 https://www.moakt.com
+https://www.mod.gov.il
 https://www.modash.io
 https://www.mofang53.com
 https://www.mogozobo.com
@@ -11540,6 +11550,7 @@ https://www.tmtpost.com
 https://www.tnhh.net
 https://www.tntyun.cc
 https://www.tokeniko.com
+https://www.tokenrouter.com
 https://www.tomatov2.buzz
 https://www.tomsguide.com
 https://www.tomshardware.com
@@ -12129,6 +12140,7 @@ https://xtyun.top
 https://xuchi.name
 https://xueqiu.com
 https://xueqiucloud.top
+https://xueshi.dev
 https://xueyejiasu.com
 https://xuinibuhuizhenxinleba.v2bp.rest
 https://xunlei-api.okay.casa
