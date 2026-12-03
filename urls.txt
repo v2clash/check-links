@@ -579,11 +579,13 @@ http://laobideng.xyz
 http://latency-test.skk.moe
 http://leviko-al2299.shopingggg.ir:43558
 http://leviko-al6761.shopingggg.ir:43558
+http://leviko-at2220.shopingggg.ir:19999
 http://leviko-ch0140.shopingggg.ir:19999
 http://leviko-ch0322.shopingggg.ir:19999
 http://leviko-ch4470.shopingggg.ir:19999
 http://leviko-ch7340.shopingggg.ir:19999
 http://leviko-ch9924.shopingggg.ir:19999
+http://leviko-ch9937.shopingggg.ir:19999
 http://leviko-de3729.shopingggg.ir:19999
 http://leviko-de8397.shopingggg.ir:19999
 http://leviko-fr5418.shopingggg.ir:19999
@@ -2851,6 +2853,7 @@ https://beibei.cloud
 https://beiten.ir
 https://beiyon.hanbao.lol
 https://beiyon4.hanbao.lol
+https://belindoc.com
 https://bellingcat.gitbook.io
 https://bellroy.com
 https://belowthesurface.amsterdam
@@ -3565,6 +3568,7 @@ https://cm.qc77.cn
 https://cml88.232885.qzz.io
 https://cml88.dupontjoy.shop
 https://cn.bbtec.us
+https://cn.investing.com
 https://cn.newbee.cyou
 https://cn.newbee888.cc
 https://cn.nikkei.com
@@ -3680,6 +3684,7 @@ https://corich.cc
 https://coronavirus.jhu.edu
 https://corporate.visa.com
 https://cors.buildtest.site
+https://cortexmetrics.io
 https://coscup.org
 https://count.awavenue.top
 https://count.getloli.com
@@ -3783,6 +3788,7 @@ https://d94deab8.ghelper.me
 https://da1f095b.joker-b64.pages.dev
 https://dad.xiaobaivpn.cyou
 https://dadada.acaisbest.com
+https://dadazhen.com
 https://dadohadhoaohwd.hioshdasidoa.space
 https://dadw.sfsfwfwscsd3333.space
 https://dafabed3.ghelper.me
@@ -4208,6 +4214,7 @@ https://docs.gitea.com
 https://docs.gitlab.com
 https://docs.godoos.com
 https://docs.gofiber.io
+https://docs.grok.com
 https://docs.hedgedoc.org
 https://docs.honeycomb.io
 https://docs.immudb.io
@@ -4864,6 +4871,7 @@ https://firecore.com
 https://firmus.co
 https://fish.audio
 https://fishchips.io
+https://fitgirl-repacks.site
 https://fixupx.com
 https://fjc.best
 https://fk.wangdu.site
@@ -7614,6 +7622,7 @@ https://prometheus-operator.dev
 https://prometheus.ac.cn
 https://prometheus.io
 https://prometheus.monitor.azure.com
+https://promies.net
 https://prompt.fffarda.ir
 https://prompt.ql.app
 https://prompts.chat
@@ -9453,6 +9462,7 @@ https://times1743414655.subtangniu.top:9606
 https://times1743416610.subtangniu.top:9606
 https://times1750269890.subxiandan.top:9604
 https://times1786120435.subnodejs-catnet.com
+https://timesofindia.indiatimes.com
 https://tineye.com
 https://tingtalk.me
 https://tinker.thinkingmachines.ai
@@ -11296,6 +11306,7 @@ https://www.prnewswire.co.uk
 https://www.prnewswire.com
 https://www.processon.com
 https://www.producthunt.com
+https://www.promies.net
 https://www.proofatlas.ai
 https://www.prop.cf
 https://www.proxifier.com
@@ -12303,6 +12314,7 @@ https://yun.dashiba.com
 https://yun.ir
 https://yun.iyiyun.xyz
 https://yun.xiaoyao01.com
+https://yunamo.com
 https://yunanyun.app
 https://yunduanjc.top
 https://yunfanplus.com
