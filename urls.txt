@@ -247,6 +247,12 @@ http://coolaf.com
 http://coolshell.cn
 http://cp.cloudflare.com
 http://creativecommons.org
+http://credit.last-man-app.tokenized.name:21651
+http://credit.last-man-app.tokenized.name:21652
+http://credit.last-man-app.tokenized.name:21653
+http://credit.last-man-app.tokenized.name:21654
+http://credit.last-man-app.tokenized.name:21655
+http://credit.last-man-app.tokenized.name:21656
 http://csgo3.fask511.cfd:1588
 http://css-weekly.com
 http://cssanimation.rocks
@@ -646,6 +652,7 @@ http://moa2502.fraternizey.com:31821
 http://mobile.bole.netease.com
 http://moboir.990586.ir.cdn.ir
 http://modash.io
+http://mojigr.fusetea.ir:1202
 http://mopl.v2try.sbs:32062
 http://mosi.monster.freehost.io
 http://mozilla.org
@@ -864,6 +871,7 @@ http://soft.vpser.net
 http://somewhere.com
 http://soonhk.soon.guru:40000
 http://soontw.soon.guru:40020
+http://sos.zompen.ir
 http://source.scripting.com
 http://south-a1.pkyun.xyz:23743
 http://speedtest.net
@@ -919,6 +927,7 @@ http://t.cn
 http://t.qq.com
 http://t.smxhx.com
 http://tabdeal.org
+http://tadrisaneh.com
 http://talasea.ir
 http://tapirgo.com
 http://targetkiller.net
@@ -1838,6 +1847,7 @@ https://97893-2-34-333-9-ioikkd.xswl-fff.com
 https://9877.kstore.space
 https://98a6251b6cd7471da86cca993b6dbe6f.36d.biz
 https://98d8c292.ghelper.me
+https://99.ooooooo-0.ggff.net
 https://996.fugui.lol
 https://999.youtu0.com
 https://9994a273.ghelper.me
@@ -4001,6 +4011,7 @@ https://dev.maxmind.com
 https://dev.standardbeagle.com
 https://dev.to
 https://developer.1password.com
+https://developer.adobe.com
 https://developer.amd.com.cn
 https://developer.android.com
 https://developer.ant-ling.com
@@ -4108,6 +4119,7 @@ https://dl.p6p.net
 https://dl.toolschi.com
 https://dl.vfkum.website
 https://dl1.androidcloob.com
+https://dl1.fengyejichang.com
 https://dl12.megadl.click
 https://dl13.megadl.click
 https://dl2-extractleech.runflare.run
@@ -5591,6 +5603,7 @@ https://hyvps.hytron.io
 https://hyyrg.no-mad-world.club
 https://hz.dport.top
 https://hzyy.lanzoux.com
+https://i.1026-02.kdns.fr
 https://i.12.kg
 https://i.chzbgr.com
 https://i.delta.chat
@@ -5723,6 +5736,7 @@ https://internals.rust-lang.org
 https://international.caixin.com
 https://internettanhop.shop
 https://internxt.com
+https://interoperable-context.org
 https://intl.budingcat.xyz
 https://inv.dginv.click
 https://inv03.galaxyaff.cc
@@ -6281,6 +6295,7 @@ https://lightyearvpn.com
 https://lightyun.top
 https://lihi.cc
 https://lihuayun1232.cfd
+https://like.ajiasu.top
 https://likejennie.pages.dev
 https://liljohnidc.store
 https://limbopro.com
@@ -6576,6 +6591,7 @@ https://mappsv5.caixin.com
 https://mar.bbc.xx.kg
 https://markdoc.dev
 https://market.daric.gold
+https://market.douban.com
 https://market.qeshmyar.com
 https://marketepicpanel.marketepic.ir:2087
 https://marketplace.visualstudio.com
@@ -6661,6 +6677,7 @@ https://mfqtybrzstkf.ap-northeast-1.clawcloudrun.com
 https://mfvpn.fuchen.indevs.in
 https://mgnb.vip
 https://mgsmunlock.com
+https://mh6z1.no-mad-sub.one
 https://mhxwfgsl.qjty1.buzz
 https://mi9.com
 https://miachatchannel.pages.dev
@@ -7184,6 +7201,7 @@ https://nylohb.yau96.com
 https://nymvpn.com
 https://nypost.com
 https://nyxt-browser.com
+https://o.20260926-0.kdns.fr
 https://o.ofdma.de
 https://o7pl1.no-mad-world.club
 https://obdo.cc
@@ -7408,6 +7426,7 @@ https://panelsaz.mamadhp.ir:443
 https://panstar.ai
 https://paolu.pics
 https://paper.dropbox.com
+https://paperwhisper.com
 https://pars.show
 https://parsroute.net
 https://parsuptime.com
@@ -8586,6 +8605,7 @@ https://stash.wiki
 https://stash.ws
 https://stat.ripe.net
 https://static-file-global.353355.xyz
+https://static-maps.yandex.ru
 https://static.aiguanchao.com
 https://static.ranker.com
 https://static.rust-lang.org
@@ -9510,6 +9530,7 @@ https://tiny4.org
 https://tinysystems.io
 https://tinyurl.com
 https://tippla.com.au
+https://tipradar.ai
 https://tiptap.dev
 https://titrvar.com
 https://tizi-82p.pages.dev
@@ -9547,6 +9568,7 @@ https://tool.oschina.net
 https://tool.ren
 https://tool.udptoos.com
 https://tool.yunkahulian.com
+https://toolknit.com
 https://toolpfan.xyz
 https://tools.ietf.org
 https://tools.liumingye.cn
@@ -9655,9 +9677,12 @@ https://tz.vfkum.website
 https://tz1314.top
 https://tzapi.kuaifei.net
 https://tzapi.yingmaox.cc
+https://u.222222211.xyz
 https://u.jd.com
 https://u.niceduck.cc
 https://u.sylu.cyou
+https://u.usa2029.indevs.in
+https://u.yt-1.kdns.fr
 https://u37.one
 https://u4dqz2t0x576.syynweb.shop
 https://u7icdleyqd.feishu.cn
@@ -9789,6 +9814,8 @@ https://users.dafeiji.one
 https://users.rust-lang.org
 https://usersgate.freebustraveler.uk
 https://usr.853873.xyz
+https://uu.00s.kdns.fr
+https://uu.1026-01.kdns.fr
 https://uu.66666.bond
 https://uu.iqq8.top
 https://uuidleishen.xn--cjz291d.co
@@ -10498,6 +10525,7 @@ https://www.ceipa.net
 https://www.cell.com
 https://www.centrify.com
 https://www.cerebras.ai
+https://www.cfi.net.cn
 https://www.cfmem.com
 https://www.chainnode.com
 https://www.change.org
@@ -11256,6 +11284,7 @@ https://www.nvenix.shop
 https://www.nvidia.com
 https://www.nyc.gov
 https://www.nytimes.com
+https://www.obdev.at
 https://www.octopus.com
 https://www.oiioii.ai
 https://www.okanc.com
@@ -11946,6 +11975,7 @@ https://x.keya.pw
 https://x.nsa.cc
 https://x.r555.qzz.io
 https://x.v50.lat
+https://x.www890604.dpdns.org
 https://x.xfuti.buzz
 https://x0z68.xiaoqingwa.xyz
 https://x10hosting.com
@@ -12228,7 +12258,10 @@ https://xyz.gosurfing.net
 https://xz.54264944.xyz
 https://xzjb8.no-mad-world.club
 https://y.1106-8.kdns.fr
+https://y.111155555.xyz
 https://y.355555555.xyz
+https://y.444444411.xyz
+https://y.999944444.xyz
 https://y.j-0.de5.net
 https://y.kukeyun.cc
 https://y.yfkpay.com
