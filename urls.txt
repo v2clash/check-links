@@ -2333,6 +2333,7 @@ https://api.anthropic.com
 https://api.apihs.cfd
 https://api.aqycenter.com
 https://api.asailor.org
+https://api.baibaizy.cv
 https://api.beatapi.io
 https://api.bigme.online:8211
 https://api.bilibili.com
@@ -2611,6 +2612,7 @@ https://app.lwjyj.com
 https://app.mitce.com
 https://app.mitce.net
 https://app.mokahr.com
+https://app.needai.top
 https://app.netlify.com
 https://app.nextvpn.xyz
 https://app.notion.com
@@ -2837,6 +2839,7 @@ https://bailian.uk
 https://baipiao.dingyu.cf
 https://baipiao.hgdbk.xyz
 https://baipiao.org
+https://baipiaojichang.cv
 https://baipiaojichang.xyz
 https://baipiaoyun-oss.freeloadcloud.eu
 https://baiyangxing.com
@@ -3018,6 +3021,7 @@ https://blog.devtang.com
 https://blog.diqigan.cn
 https://blog.dmitrykankalovich.com
 https://blog.douchi.space
+https://blog.ermao.net
 https://blog.est.im
 https://blog.farmostwood.net
 https://blog.feediary.com
@@ -3444,6 +3448,7 @@ https://chat.openai.com
 https://chat.qwen.ai
 https://chat.qwenlm.ai
 https://chat.tawana.online
+https://chat.wb.ru
 https://chat.whatsapp.com
 https://chat18.aichatos.xyz
 https://chat2db.opensource.alibaba.com
@@ -4154,6 +4159,7 @@ https://dl.k8s.io
 https://dl.landian.news
 https://dl.owokkvsxks.store
 https://dl.p6p.net
+https://dl.popvpn.app
 https://dl.toolschi.com
 https://dl.vfkum.website
 https://dl1.androidcloob.com
@@ -4712,6 +4718,7 @@ https://emyJAP.mcsslk.xyz
 https://en.bitcoin.it
 https://en.cppreference.com
 https://en.sedaily.ai
+https://en.sedaily.com
 https://en.softonic.com
 https://en.wikibooks.org
 https://en.yna.co.kr
@@ -5058,6 +5065,7 @@ https://free.smallsite.sbs:8443
 https://free.tharuwa.store:2096
 https://free.tharuwa.store:500
 https://free.u-8.cc:2096
+https://free.upscaler.video
 https://free.xlajiao.xyz
 https://free.zlcom.ml
 https://free1.vpny.net:2096
@@ -5878,6 +5886,7 @@ https://isignal.ir
 https://isignthis.com
 https://isitai.com
 https://iskrabot.ru
+https://isp.respina.net
 https://issues.apache.org
 https://issues.k8s.io
 https://issues.redhat.com
@@ -6592,6 +6601,7 @@ https://m7s.457.pp.ua:443
 https://m7tez.no-mad-sub.one
 https://mac.sibapp.ir
 https://mac2winer.cfd
+https://macmenubar.com
 https://macoshome.com
 https://macosicons.com
 https://macpaw.com
@@ -7049,6 +7059,7 @@ https://ndxy.fn0821.xyz
 https://ne688.688997.xyz
 https://ne997.688997.xyz
 https://nearprotocol.com
+https://nee.lv
 https://need01.keepprofit.top
 https://needay.net
 https://needay.xyz
@@ -7497,6 +7508,7 @@ https://parsroute.net
 https://parsuptime.com
 https://parsvip0.sbs:8443
 https://parsvip0.xyz:8443
+https://partner.steamgames.com
 https://partners.charisma.ir
 https://pasnet.ru
 https://pasqualepillitteri.it
@@ -7661,6 +7673,7 @@ https://pontoon.rust-lang.org
 https://pool-840979.asia1.kinto.io
 https://pool.sagithome.com
 https://popcornlab.de
+https://popvpn.app
 https://poqiang.site
 https://portal.7inet.com.cn
 https://portal.aws.amazon.com
@@ -8325,6 +8338,7 @@ https://schiffer.tech
 https://science.caixin.com
 https://science.colacloud.net
 https://scmscjmvjs.583838.xyz
+https://scnet.ir
 https://scoop.sh
 https://scrapling.readthedocs.io
 https://screego.net
@@ -8554,6 +8568,7 @@ https://solfi.pro
 https://solmira.sogoyunt.cc
 https://solon.noear.org
 https://somethingbig.ai
+https://sonarcloud.io
 https://song.al
 https://song.link
 https://songguanting.eu.org
@@ -9339,6 +9354,7 @@ https://support.getflix.com
 https://support.huaweicloud.com
 https://support.ipvanish.com
 https://support.logi.com
+https://support.mozilla.org
 https://support.nintendo.com
 https://support.nym.com
 https://support.packet.com
@@ -9419,6 +9435,7 @@ https://tagsub.cf
 https://tai-ku-la-xuanwoba.com
 https://taibai0201.xn--8stx8olrwkucjq3b.com
 https://tailchat.msgbyte.com
+https://tailremote.com
 https://tailscale.com
 https://tailwindcss.com
 https://takcharkh.snappfood.ir
@@ -9850,6 +9867,7 @@ https://us1.zhuk.dpdns.org
 https://us2.app.sysdig.com
 https://us2.campaign-archive.com
 https://usa.yuyuki.link
+https://usefulmacapps.com
 https://usemagpie.ai
 https://usepanda.com
 https://user.1vpn.sbs
@@ -9889,6 +9907,7 @@ https://uu.00s.kdns.fr
 https://uu.1026-01.kdns.fr
 https://uu.66666.bond
 https://uu.iqq8.top
+https://uuid.dongliyun.click
 https://uuidleishen.xn--cjz291d.co
 https://uupload.ir
 https://uuu.glass
@@ -10073,6 +10092,7 @@ https://vms.drweb.com
 https://vms.drweb.ru
 https://vn.zcr25.netlib.re
 https://vndb.org
+https://vnjdifkoxksa.shop
 https://vodfavor.top
 https://vogella.com
 https://voidly.ai
@@ -10105,6 +10125,7 @@ https://vpn.nguyendinhnghi.id.vn
 https://vpn.shunjianboy.top
 https://vpn.yuzhe.cc.cd
 https://vpn6688.com
+https://vpnalert.com
 https://vpnfast.online
 https://vpngiare.net
 https://vpnhack.com
@@ -10130,6 +10151,7 @@ https://vvbghy.huangshang.online
 https://vvnn.ml
 https://vvnn.tk
 https://vvs.e54.site
+https://vvsql.tannel.asia
 https://vvsub.xyz
 https://vvv.cloudshops.xyz
 https://vy.zcr25.dedyn.io
@@ -10592,6 +10614,7 @@ https://www.catssr.top
 https://www.catssr.xyz
 https://www.cberner.com
 https://www.cbr.com
+https://www.cbsnews.com
 https://www.ccsub.online
 https://www.ccsub.org
 https://www.cctalk.com
@@ -10781,6 +10804,7 @@ https://www.envoyproxy.io
 https://www.epicgames.com
 https://www.epubit.com
 https://www.erikpartridge.com
+https://www.ermao.net
 https://www.erupt.xyz
 https://www.eset.com
 https://www.etemadnewspaper.ir
@@ -11600,6 +11624,7 @@ https://www.spamhaus.org
 https://www.spcloud.us
 https://www.speedtest.net
 https://www.speedtestmobile.de
+https://www.speedur.org:2096
 https://www.spotify.com
 https://www.sqlite.org
 https://www.sse.com.cn
