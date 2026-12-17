@@ -735,6 +735,7 @@ http://oooooo.oooooo.buzz:37409
 http://oooooo.oooooo.buzz:38303
 http://oooooo.oooooo.buzz:409
 http://oooooo.oooooo.buzz:833
+http://opcfoundation.org
 http://open.qianmi.com
 http://open.weibo.com
 http://openai.com
@@ -3400,6 +3401,7 @@ https://ce433ae2.jego.vip
 https://ce898261.jego.vip
 https://celglfkvoldml0lwenh1ek4ok.fodpap8o5gdxv216p5642d9.workers.dev
 https://cellfie.ge
+https://cellulardata.ubigi.com
 https://cenguigui.cn
 https://centrixnodes.net
 https://cert-manager.io
@@ -3958,6 +3960,7 @@ https://daylysub.go4sharing.repl.co
 https://db.995677.xyz
 https://db.idrblab.net
 https://db540235.ghelper.me
+https://dbg.re
 https://dbjc.xyz
 https://dbxio.com
 https://dc.arsalandalvand.ir
@@ -5629,6 +5632,7 @@ https://httb.ir
 https://httpbin.org
 https://httpie.io
 https://htvviru.top
+https://huahaiyun.online
 https://huahe.link
 https://huaikhwang.central-world.org
 https://huan.ma-etcs.fun
@@ -5682,6 +5686,7 @@ https://hzyy.lanzoux.com
 https://i.1026-02.kdns.fr
 https://i.12.kg
 https://i.99-00.kdns.fr
+https://i.ajiasu.top
 https://i.chzbgr.com
 https://i.delta.chat
 https://i.erdon.cc
@@ -6451,6 +6456,7 @@ https://linuxdo.icmpmiao.cc
 https://linuxdoboard.webn.cc
 https://liqiang.io
 https://lisahost.com
+https://lists.debian.org
 https://lite.ego.app
 https://lite.tiktok.com
 https://lite.yuansu.app
@@ -8448,6 +8454,7 @@ https://shadowrocket.uk
 https://shahraranews.ir
 https://shan-cloud.xyz
 https://shandiandog.com
+https://shandianhu.lol
 https://shanhai.me
 https://shanhai.one
 https://shanlinks.com
