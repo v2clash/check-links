@@ -288,6 +288,7 @@ http://dd.ewmld2.one
 http://ddialliance.org
 http://de5.taskflowhub.org:2083
 http://deanattali.com
+http://decdn1.gymyoga.ir
 http://deepquery.cn
 http://deepyeti.ucsd.edu
 http://defyxvpn.com
@@ -2482,6 +2483,7 @@ https://api.star-history.com
 https://api.starbb.sbs
 https://api.starlink.fan
 https://api.steeves-j-brown.com
+https://api.stripe.com
 https://api.stytch.com
 https://api.sub-100.one
 https://api.sub-200.club
@@ -4019,6 +4021,7 @@ https://deepwiki.com
 https://deershare.com
 https://defold.com
 https://defucloud.vip
+https://defyxvpn.com
 https://degyax.com
 https://degyax.one
 https://demo.aapanel.com
@@ -5785,6 +5788,7 @@ https://img.xuvip.top
 https://img.ytools.cc
 https://imgurl.ir
 https://immersivetranslate.com
+https://immich.app
 https://immmmm.com
 https://imperialb.in
 https://impress-preprod.beta.numerique.gouv.fr
@@ -7532,6 +7536,7 @@ https://panel.nfspeed01.com
 https://panel.orangehub.fun:8443
 https://panel.quickservice.sbs
 https://panel.quickv2.com
+https://panel.royallegacy.ir:2096
 https://panel.sbohanzi.shop
 https://panel.shabtaban.ir
 https://panel.trxlnsnet.ir:2096
@@ -8411,6 +8416,7 @@ https://search.naver.com
 https://secretinsociety.com
 https://securelist.com
 https://security.cloudflare-dns.com
+https://security.org
 https://securityaffairs.com
 https://securityserver.dev01.devland.is
 https://see-mybb-6.com
@@ -8767,6 +8773,7 @@ https://store.lizhi.io
 https://store.steampowered.com
 https://store.zes.one
 https://storyboard.openstack.org
+https://straitsresearch.com
 https://strategyofsecurity.com
 https://stream.git-news.local
 https://streamable.com
@@ -10231,6 +10238,7 @@ https://wallabag.org
 https://wallcats.net
 https://wallgold.ir
 https://wallstreetcn.com
+https://wamc.org
 https://wangchujiang.com
 https://wangdazhuang.top
 https://wangdoc.com
@@ -10960,6 +10968,7 @@ https://www.fzyt1.com
 https://www.g.cn
 https://www.gacgroup.com
 https://www.gamedeveloper.com
+https://www.gamerpdla.cc
 https://www.gamescom.global
 https://www.gan.ai
 https://www.gaojiyun.vip
@@ -11339,6 +11348,7 @@ https://www.mojie.cyou
 https://www.mojie.me
 https://www.mongodb.com
 https://www.mooc.cn
+https://www.moonlitquay.com
 https://www.moonriver.sbs
 https://www.morningstar.com
 https://www.moviesho.com
@@ -11633,6 +11643,7 @@ https://www.scmp.com
 https://www.scottaaronson.com
 https://www.sec-wiki.com
 https://www.sec.gov
+https://www.security.org
 https://www.sega.co.jp
 https://www.semafor.com
 https://www.sensenova.cn
@@ -11903,6 +11914,7 @@ https://www.vtwoc3.top
 https://www.vtwoc4.top
 https://www.vultr.com
 https://www.w1y1.xyz
+https://www.wamc.org
 https://www.wangdu.site
 https://www.wangyunf.com
 https://www.war.gov
