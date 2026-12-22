@@ -338,6 +338,7 @@ http://dopebox.to
 http://dopr.rehan-iogsar.ir:4680
 http://down.dxiazaicc.com
 http://down.kanqiu855.com
+http://down.kanqiu857.com
 http://download.cirros-cloud.net
 http://download.oracle.com
 http://download.riferoser.icu:56594
@@ -680,6 +681,7 @@ http://mp.weixin.qq.com
 http://mrpm.cc
 http://msvpn.gougouvpn.xyz:88
 http://mtb.waymarkedtrails.org
+http://muivpn1.iyooz.ir:1080
 http://mvilla.it
 http://mvo-dl.top
 http://mx2.drawnrisha.one:55988
@@ -2987,6 +2989,7 @@ https://billing.highendnetwork.com
 https://billing.stripe.com
 https://bin.mudfish.net
 https://bin.oksh.re
+https://binderpage.com
 https://bing.com
 https://biofy.cn
 https://biont-training.eu
@@ -3673,6 +3676,7 @@ https://cnbeta.com.tw
 https://cnfeat.com
 https://cnnic.cnnic.link
 https://coa-web-2.auth.us-east-1.amazoncognito.com
+https://cocc-ok.s.tbw2.com
 https://cockpit.sumsub.com
 https://cococloud.online
 https://cocolink.org
@@ -6378,6 +6382,7 @@ https://leviko.godmojtaba.workers.dev
 https://lewiscampbell.tech
 https://leworkcihsa.shop
 https://lfkociusahd.shop
+https://lg.dmit.sh
 https://lh2gry1fffkx.top
 https://li2.drsaina.com
 https://liangxin.xyz
@@ -6460,6 +6465,7 @@ https://links.azurefd.net
 https://links.bocchi2b.top
 https://links.etekanesh.com
 https://links.freebustraveler.uk
+https://links.kawaii520.cyou
 https://links.krea.ai
 https://linktr.ee
 https://linkuserssnk.xxyjx.cc
@@ -7836,6 +7842,7 @@ https://proxy.batiex.ink
 https://proxy.bilinerz.eu.org
 https://proxy.bingtao.xyz
 https://proxy.crazygeeky.com
+https://proxy.enzonic.com
 https://proxy.fldhhhhhh.top
 https://proxy.hongx.sbs
 https://proxy.kinhweb.com
@@ -9711,6 +9718,7 @@ https://token4.bailiqun.top
 https://token604.us.kg
 https://tokenapi.fbcloud.lol
 https://tokenstead.ai
+https://tomshardware.com
 https://tonscan.org
 https://tonviewer.com
 https://too.st
@@ -10633,6 +10641,7 @@ https://www.bitgetapp.com
 https://www.bitunix.com
 https://www.bizcover.com.au
 https://www.bjch123.com
+https://www.bjch321.com
 https://www.bjch999.com
 https://www.blackberry.com
 https://www.bland.ai
@@ -11471,6 +11480,7 @@ https://www.okanc.net
 https://www.okvpn.cc
 https://www.oldmapsonline.org
 https://www.ollama.com
+https://www.omgubuntu.co.uk
 https://www.omm556.xyz
 https://www.omtk.xyz
 https://www.onamae.com
@@ -12351,6 +12361,7 @@ https://xn--mesr8b36x.com
 https://xn--mesr8b36xr0o.com
 https://xn--mest48anb1j.com
 https://xn--mest5a943ag8x.com
+https://xn--mesv5cc3vez4a.com
 https://xn--mesv7f5toqlp.club
 https://xn--mesv7f5toqlp.com
 https://xn--mesv7f5toqlp.org
