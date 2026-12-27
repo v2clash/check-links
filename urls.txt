@@ -656,6 +656,7 @@ http://main.pythash.tr
 http://man7.org
 http://mao.kipfel.kdns.fr
 http://maprdocs.mapr.com
+http://masterplus.mlbaz.ir:555
 http://mbox.idsduf.com
 http://media.onecloudtraining.com
 http://melious.ai
@@ -1620,6 +1621,7 @@ https://3kiesc1o3e33fqc45h.mx15z6u2bmf3x01z1.workers.dev
 https://3o.hk
 https://3ra4214.tjsd.site
 https://3uncoxr62b7o.top
+https://3uowbhxow4.pages.dev
 https://3x-ui-production-201f.up.railway.app
 https://3x.lbruh.xyz:2096
 https://3x7.de
@@ -2033,6 +2035,7 @@ https://aaaaa.1127-00.ccwu.cc
 https://aaaaaa.1127-00.ccwu.cc
 https://aaaaaaa.1127-00.ccwu.cc
 https://aac.wzai.top
+https://aaronfeller.substack.com
 https://aaxc.club
 https://ab.551221.xyz
 https://ab.dabai.in
@@ -2144,6 +2147,7 @@ https://aftabnews.ir
 https://afun-waf.trafficmanager.net
 https://afun.la
 https://ag.bnpm.dynu.net:30443
+https://agenccy.ai
 https://agent.garrettstimpson.ca
 https://agentrouter.org
 https://agentskills.io
@@ -2404,6 +2408,7 @@ https://api.hk03.fysub.com
 https://api.honeycomb.io
 https://api.htpn.me
 https://api.huasheng.cn
+https://api.hub.sybil.com
 https://api.hy2.lol
 https://api.hypsinoia.com
 https://api.iamhc.cn
@@ -3400,6 +3405,7 @@ https://cdn.wumaojichang.com
 https://cdn.wwkejishe.top
 https://cdn.xmrth.cloud
 https://cdn.xmrth.one
+https://cdn.xoomlia.com
 https://cdn.yom666.net
 https://cdn.z.wiki
 https://cdn0.yuncloud.space
@@ -4112,6 +4118,7 @@ https://developers.redhat.com
 https://developers.sap.com
 https://developers.slashdot.org
 https://devework.com
+https://devin.ai
 https://devolutions.net
 https://dewatermark.ai
 https://dexidp.io
@@ -4394,6 +4401,7 @@ https://docs.turso.tech
 https://docs.vllm.ai
 https://docs.vmware.com
 https://docs.volta.sh
+https://docs.weblibre.eu
 https://docs.x.ai
 https://docs.z.ai
 https://docsify.js.org
@@ -4443,6 +4451,7 @@ https://doh.tiarap.org
 https://doh3.dns.nextdns.io
 https://doi.org
 https://dokng.com
+https://dolphin-emu.org
 https://dom.spec.whatwg.org
 https://domactions.com
 https://domain-admin.readthedocs.io
@@ -5263,6 +5272,7 @@ https://gethomepage.dev
 https://geti2p.net
 https://getinfo.bigbigwatermelon.com
 https://getinfo.bigwatermelon.org
+https://getlinka.app
 https://getmalus.com
 https://getnode.dksb.store
 https://getnohuman.com
@@ -5289,6 +5299,7 @@ https://gh.sunguoqi.com
 https://ghcr.io
 https://ghj.apocalypse.cc.cd
 https://ghostcc.cc
+https://ghosttown.dev
 https://ghproxy.com
 https://ghproxy.net
 https://giaoyun.xyz
@@ -5917,6 +5928,7 @@ https://ipv4-xtom-osa-1.edge.nextdns.io
 https://ipv4-zepto-hkg-1.edge.nextdns.io
 https://ipv4-zepto-mci-1.edge.nextdns.io
 https://ipv4-zepto-sel-1.edge.nextdns.io
+https://ipv4.fxxk.dedyn.io
 https://ipv6-anexia-han-1.edge.nextdns.io
 https://ipv6-anexia-hkg-1.edge.nextdns.io
 https://ipv6-anexia-tpe-1.edge.nextdns.io
@@ -5927,6 +5939,7 @@ https://ipv6-vultr-sel-1.edge.nextdns.io
 https://ipv6-xtom-osa-1.edge.nextdns.io
 https://ipv6-zepto-hkg-1.edge.nextdns.io
 https://ipv6-zepto-sel-1.edge.nextdns.io
+https://ipv6.fxxk.dedyn.io
 https://ipw.cn
 https://iqiaqia.xyz
 https://ir.amd.com
@@ -6716,6 +6729,7 @@ https://mambu.com
 https://man7.org
 https://manaedge.com
 https://manage.ermao.net
+https://mangaot.top
 https://manhtienvpn.site
 https://manticoresearch.com
 https://manual.manticoresearch.com
@@ -6725,6 +6739,7 @@ https://maomeng.xyz
 https://maossr.top
 https://maoy.cc
 https://maple.icu
+https://maple.niva.fyi
 https://mappsv5.caixin.com
 https://mar.bbc.xx.kg
 https://markdoc.dev
@@ -6767,6 +6782,7 @@ https://maya.net
 https://maze.toys
 https://mb.manbo8.site
 https://mbinary.xyz
+https://mc.gpt2d.com
 https://mc.jiedianxielou.workers.dev
 https://mc.merill.net
 https://mci.ir
@@ -10503,6 +10519,7 @@ https://wwaox.lanzouu.com
 https://wwaxs.lanzouu.com
 https://wwbbd.lanzouw.com
 https://wwbpv.lanzouu.com
+https://wwbtk.lanzouq.com
 https://wwe.lanzoui.com
 https://wwe.trx1.cyou
 https://wwht.lanzoue.com
@@ -12133,6 +12150,7 @@ https://www.zdf.de
 https://www.zdoc.app
 https://www.zeiss.com
 https://www.zentao.net
+https://www.zerohedge.com
 https://www.zeroscience.mk
 https://www.zhangxinxu.com
 https://www.zhaobg.com
