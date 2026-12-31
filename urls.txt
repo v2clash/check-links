@@ -608,6 +608,7 @@ http://leviko-ch0140.shopingggg.ir:19999
 http://leviko-ch0322.shopingggg.ir:19999
 http://leviko-ch4470.shopingggg.ir:19999
 http://leviko-ch7340.shopingggg.ir:19999
+http://leviko-ch8009.shopingggg.ir:19999
 http://leviko-ch9924.shopingggg.ir:19999
 http://leviko-ch9937.shopingggg.ir:19999
 http://leviko-de3729.shopingggg.ir:19999
@@ -2094,6 +2095,7 @@ https://act.qzone.qq.com
 https://acx3s.gardenparty.one
 https://ad1b0156.ghelper.me
 https://ad62e717.ghelper.me
+https://adaptionlabs.ai
 https://adblock.doh.mullvad.net
 https://adblock.mydns.network
 https://adblockultimate.net
@@ -3858,6 +3860,7 @@ https://cxx.koipy.lol
 https://cyanmori.com
 https://cybdetective.com
 https://cyberguard.cfd
+https://cyberinsider.com
 https://cybernews.com
 https://cyberpress.org
 https://cyberscoop.com
@@ -5528,6 +5531,7 @@ https://harryyifei.notion.site
 https://hashcloud.cz
 https://hawstein.com
 https://hbr.org
+https://hbradar.ran9lab.com
 https://hd-space.org
 https://hd.pangzi5.top
 https://hd7.a7lakoora.com
@@ -6358,6 +6362,7 @@ https://lab.skk.moe
 https://labnana.com
 https://labs.heygen.com
 https://labs.it
+https://ladybird.org
 https://lafuseevansbazc.only4subs.uk
 https://laibajc.top
 https://laibuji.pics
@@ -6830,6 +6835,7 @@ https://mercedes1208.xn--3iq226gfdb94q.com
 https://merge.zabc.net
 https://merlinblog.xyz
 https://mermeroo.mehifarahi8132.workers.dev
+https://meshwallet.onelink.me
 https://messengerlivec26.iranlms.ir
 https://meta-7fk.pages.dev
 https://meta.appinn.net
@@ -8222,6 +8228,7 @@ https://rk.xn--mest45ax3al6m4k5cvwf.shop
 https://roadmap.sh
 https://robbietilton.com
 https://robertohuertas.com
+https://robotics.xiaomi.com
 https://rockblack.pro
 https://rocket.rs
 https://rockstarintel.com
@@ -8545,6 +8552,7 @@ https://shadowlink.vip
 https://shadowmere.akiel.dev
 https://shadowmere.xyz
 https://shadowpocket.site
+https://shadowproxy66.onup.dev
 https://shadowrocket.uk
 https://shahraranews.ir
 https://shan-cloud.xyz
@@ -8672,6 +8680,7 @@ https://snailjob.opensnail.com
 https://snangua.com
 https://snapp.market
 https://snappfood.ir
+https://snappix.app
 https://snapreels.net
 https://snapwc.com
 https://sni.111000.dynv6.net
@@ -9460,6 +9469,7 @@ https://subv3.nanoport.xyz
 https://subvault-bot.darianobel.workers.dev
 https://subw.benzccc.com
 https://subweb.ccsub.site
+https://subx.386208.xyz
 https://subx3.5mu.cc
 https://success.practifi.com
 https://suda.sub.koicloud.pw
@@ -11676,6 +11686,7 @@ https://www.qqorw.cn
 https://www.qualcomm.cn
 https://www.qualcomm.com
 https://www.qunima.cc
+https://www.qwencloud.com
 https://www.rabbitmq.com
 https://www.racevpn.com
 https://www.racknerd.com
@@ -12186,6 +12197,7 @@ https://www.zhujue.net
 https://www.ziyoufly.com
 https://www.zmonster.me
 https://www.zmrenwu.com
+https://www.zoomg.ir
 https://www.zoomit.ir
 https://www.zoomon.ir
 https://www.zotero.org
