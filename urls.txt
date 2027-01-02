@@ -341,6 +341,7 @@ http://down.dxiazaicc.com
 http://down.kanqiu855.com
 http://down.kanqiu857.com
 http://down.kanqiu859.com
+http://down.kanqiu861.com
 http://download.cirros-cloud.net
 http://download.oracle.com
 http://download.riferoser.icu:56594
@@ -618,6 +619,7 @@ http://leviko-de8397.shopingggg.ir:19999
 http://leviko-fr5418.shopingggg.ir:19999
 http://leviko-fr8064.shopingggg.ir:19999
 http://leviko-fr9789.shopingggg.ir:19999
+http://leviko-il7549.shopingggg.ir:19999
 http://leviko-it0888.shopingggg.ir:19999
 http://leviko-nl1782.shopingggg.ir:19999
 http://leviko-nl8644.shopingggg.ir:19999
@@ -3241,6 +3243,7 @@ https://bulinkbulink.com
 https://bunnyspeedox.online
 https://buoujichang.xyz
 https://businesshub.avast.com
+https://butnono.com
 https://butppo.473221.xyz
 https://butterfly-dag.gitee.io
 https://buy.stripe.com
@@ -6208,6 +6211,7 @@ https://kaolacloud.site
 https://kaopu.news
 https://karing.app
 https://karzar.net
+https://kaspersky.com
 https://kate-editor.org
 https://kawaiifreevpn-7ds.pages.dev
 https://kawaiifreevpn.pages.dev
@@ -7401,6 +7405,7 @@ https://nylohb.yau96.com
 https://nymvpn.com
 https://nypost.com
 https://nyxt-browser.com
+https://nztool.com
 https://o.00000069.kdns.fr
 https://o.00oooo.kdns.fr
 https://o.20260926-0.kdns.fr
@@ -8746,6 +8751,7 @@ https://sp.nfsq.me
 https://space.bilibili.com
 https://spacewarofdonation.surgutgame.ru
 https://spacex2036.net
+https://spacexsi.com
 https://spatie.be
 https://spcloud.info
 https://speakerdeck.com
@@ -9117,6 +9123,7 @@ https://sub.pddf.shop
 https://sub.phantombot.ru
 https://sub.pianyi.info
 https://sub.pianyijichang.com
+https://sub.picumin.com
 https://sub.pigeon-sub.one
 https://sub.pingboostermmd.xyz
 https://sub.pmsub.me
@@ -9544,6 +9551,7 @@ https://svip.dovenweb.com
 https://svip.ttyun.eu.org
 https://svip.xy666.ggff.net
 https://svip8.cn
+https://svn.mobiletanaz.com:2053
 https://svn.redmine.org
 https://svn.xn--gmqaaaaaaaa.com
 https://sw.g3wip.uk
@@ -9624,6 +9632,7 @@ https://tas360.au
 https://taskfile.dev
 https://tategaki.de
 https://tavis.tw
+https://tb3.cn
 https://tc.cmnet.cc.cd
 https://tc.qy1357.top
 https://tc.r07.cloudns.be
@@ -9814,6 +9823,7 @@ https://token4.bailiqun.top
 https://token604.us.kg
 https://tokenapi.fbcloud.lol
 https://tokenstead.ai
+https://tomai.uk
 https://tomshardware.com
 https://tonscan.org
 https://tonviewer.com
@@ -10345,6 +10355,7 @@ https://w7s2x365t.com
 https://wEHx49R5Z4CJWf9iNF0r.yun.cat
 https://wa.me
 https://waa.ai
+https://wadadigitallab.com
 https://waf.uusec.com
 https://waifu.kurumi.biz.id
 https://waiyuka.cc
@@ -10459,6 +10470,7 @@ https://whatshub.top
 https://whatson.bfi.org.uk
 https://wheel.nakhoda.trade
 https://whejkfjiwe.shop
+https://whitedns.online
 https://whitehouse.gov
 https://whk.life
 https://who.1ms.dog
@@ -11459,6 +11471,7 @@ https://www.mk2031.com:9443
 https://www.mk2040.com:9163
 https://www.mk2120.com:9979
 https://www.mkcloud.net
+https://www.mlh.com
 https://www.mm9.ltd
 https://www.mnucv.xyz
 https://www.moakt.com
@@ -11985,6 +11998,7 @@ https://www.uisdc.com
 https://www.un.org
 https://www.unibo.it
 https://www.uniprot.org
+https://www.unite.ai
 https://www.unrealengine.com
 https://www.uoyun.com
 https://www.upee.review
